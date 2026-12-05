@@ -1,0 +1,15 @@
+{
+  "name": "jabo-coffee",
+  "version": "1.0.0",
+  "private": true,
+  "engines": { "node": ">=22.13" },
+  "scripts": {
+    "setup": "npm install --prefix server && npm install --prefix client && npm run build",
+    "build": "npm run build --prefix client",
+    "start": "npm start --prefix server",
+    "dev:server": "npm run dev --prefix server",
+    "dev:client": "npm run dev --prefix client",
+    "reset-password": "npm run reset-password --prefix server --",
+    "test": "npm test --prefix server"
+  }
+}
